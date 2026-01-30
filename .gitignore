@@ -1,0 +1,8 @@
+# 当需要取反以使 Git 进行管理时，需要把每级目录的取反都写出来。
+**/*
+
+!.gitignore
+!*.md
+
+# bash
+!.bash_custom

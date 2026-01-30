@@ -1,0 +1,12 @@
+# Use vi mode.
+set -o vi
+
+# Prompt style.
+BLUE="\[\e[34m\]"
+CYAN="\[\e[36m\]"
+PINK="\[\e[38;5;218m\]"
+LAVENDER="\[\e[38;5;177m\]"
+LIGHT_PURPLE="\[\e[38;5;183m\]"
+RESET="\[\e[0m\]"
+
+PS1="${LIGHT_PURPLE}┏[${RESET} ${LIGHT_PURPLE}\u@WSL2${LIGHT_PURPLE}][${RESET} ${CYAN}\W${LIGHT_PURPLE}]\n┖[${RESET} ${LIGHT_PURPLE}\t] ${PINK}♥ "
